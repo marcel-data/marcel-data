@@ -41,3 +41,13 @@ Thank you for visiting my profile!
 
 ---
 *Learning continuously. Analysing intelligently. Growing consistently.*
+
+## My Projects
+
+### 1. 2016–2018 Multi-Year Sales Analysis
+
+An Excel-based sales analysis project exploring revenue, profitability, customer performance, product performance, and year-over-year trends.
+
+**Tools:** Microsoft Excel, Power Query, PivotTables, PivotCharts, Dashboard and Slicers.
+
+[View Project Repository](https://github.com/marcel-data/2016-2018-sales-analysis)
